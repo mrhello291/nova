@@ -1,4 +1,4 @@
-// Nova motion (linux-themer profile "graphite-nova")
+// Nova motion (linux-themer profile "nova")
 //
 // One feel for everything that comes and goes: it rises a little into place, and leaves the
 // same way. Windows are in windows.js, menus, Alt+Tab and the shell's dialogs in popups.js,

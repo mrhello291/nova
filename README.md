@@ -1,13 +1,17 @@
-# Graphite Nova
+# Nova
 
-[Graphite](../graphite) taken further: the same slate accent on cooler, deeper
+[Graphite](https://github.com/mrhello291/graphite) taken further: the same slate accent on cooler, deeper
 glass, plus a notch, desktop widgets and four panels that appear when you ask
-for them. Made for Ubuntu 26.04 / GNOME 50.
+for them. A profile for [linux-themer](https://github.com/mrhello291/linux-themer), made for Ubuntu 26.04 / GNOME 50.
 
 ```console
-$ themer apply graphite-nova      # then log out and back in: it brings new extensions
-$ themer apply graphite           # and back again
+$ themer add https://github.com/mrhello291/nova
+$ themer apply nova          # then log out and back in: it brings new extensions
+$ themer apply graphite      # and back again
 ```
+
+Nova builds on Graphite, which comes with linux-themer. If themer can't find it:
+`themer add https://github.com/mrhello291/graphite`.
 
 ## Shortcuts
 
@@ -91,7 +95,7 @@ temperature, the sky, the day's highest and lowest, and the next five hours.
 
 The forecast comes from [Open-Meteo](https://open-meteo.com), free and without an account. It's
 asked every half hour, for all your cities at once, and gets their positions, never yours. The last
-answer is kept in `~/.local/share/graphite-nova/weather.json`.
+answer is kept in `~/.local/share/nova/weather.json`.
 
 ## The tabs
 
@@ -159,7 +163,7 @@ The palette comes with `themer apply`. The rest needs one line in `~/.bashrc` or
 `~/.bash_aliases`, since themer doesn't edit your shell's files:
 
 ```bash
-[ -r ~/.config/graphite-nova/terminal.bash ] && . ~/.config/graphite-nova/terminal.bash
+[ -r ~/.config/nova/terminal.bash ] && . ~/.config/nova/terminal.bash
 ```
 
 It uses whichever of these are installed:
@@ -185,7 +189,15 @@ flowchart LR
     classDef out fill:#bbf7d0,stroke:#15803d,color:#052e16
 ```
 
+**To work on Nova,** clone it next to Graphite, where its build looks for it. themer's own
+`profiles/` folder is such a place:
+
+```console
+$ cd linux-themer/profiles && git clone https://github.com/mrhello291/nova nova
+$ themer apply nova          # links into the folder, so most edits show live
+```
+
 Run `dev/build.py` after changing Graphite's styling or a file in `dev/shared/`.
 A file in `shell/` and `gtk-*/`, and `extensions.d/blur-my-shell-pipelines.toml`, is generated,
 so an edit there is lost. How the glass looks is set at the top of `dev/shared/glass.js`. Why it works this way is in
-[design decisions](../../docs/design-decisions.md#graphite-nova).
+[design decisions](docs/design-decisions.md).

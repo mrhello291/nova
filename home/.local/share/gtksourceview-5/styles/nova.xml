@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Graphite Nova for GtkSourceView 5 (Text Editor and other apps that use it): GNOME's own
+<!-- Nova for GtkSourceView 5 (Text Editor and other apps that use it): GNOME's own
      dark syntax colours on Nova's window colour, with slate for the selection. -->
-<style-scheme id="graphite-nova" name="Graphite Nova" parent-scheme="Adwaita-dark" version="1.0">
+<style-scheme id="nova" name="Nova" parent-scheme="Adwaita-dark" version="1.0">
   <author>linux-themer</author>
   <description>GNOME's dark syntax colours on cool, deep slate</description>
   <metadata>

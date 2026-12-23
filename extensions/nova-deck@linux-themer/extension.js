@@ -1,4 +1,4 @@
-// Nova deck (linux-themer profile "graphite-nova")
+// Nova deck (linux-themer profile "nova")
 //
 // A panel that slides in from the left with Super+C: system graphs, the apps using the most
 // memory (with a button that asks one to quit, like its own close button would), timers,

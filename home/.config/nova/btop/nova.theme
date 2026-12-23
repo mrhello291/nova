@@ -1,4 +1,4 @@
-# Graphite Nova for btop: slate at rest, rose only when something is nearly full or hot
+# Nova for btop: slate at rest, rose only when something is nearly full or hot
 theme[main_bg]="#11151B"
 theme[main_fg]="#C3CAD3"
 theme[title]="#EEF1F5"

@@ -70,12 +70,12 @@ const KNOWN = [
 
 // Extensions with shortcuts worth listing: [group, uuid, {key: name}]
 const EXTENSIONS = [
-    ['Graphite Nova', 'nova-deck@linux-themer', {'toggle-deck': 'Side deck'}],
-    ['Graphite Nova', 'nova-radial@linux-themer', {'toggle-radial': 'Radial menu'}],
-    ['Graphite Nova', 'nova-power@linux-themer', {'toggle-power': 'Power screen'}],
-    ['Graphite Nova', 'graphite-notch@linux-themer', {'summon-bar': 'Top bar, for a moment'}],
-    ['Graphite Nova', 'nova-join@linux-themer', {'gather-windows': 'Windows into tabs'}],
-    ['Graphite Nova', 'nova-keys@linux-themer', {'toggle-keys': 'This sheet'}],
+    ['Nova', 'nova-deck@linux-themer', {'toggle-deck': 'Side deck'}],
+    ['Nova', 'nova-radial@linux-themer', {'toggle-radial': 'Radial menu'}],
+    ['Nova', 'nova-power@linux-themer', {'toggle-power': 'Power screen'}],
+    ['Nova', 'graphite-notch@linux-themer', {'summon-bar': 'Top bar, for a moment'}],
+    ['Nova', 'nova-join@linux-themer', {'gather-windows': 'Windows into tabs'}],
+    ['Nova', 'nova-keys@linux-themer', {'toggle-keys': 'This sheet'}],
     ['Tiling', 'tiling-assistant@ubuntu.com', {
         'tile-left-half': 'Left half', 'tile-right-half': 'Right half',
         'tile-top-half': 'Top half', 'tile-bottom-half': 'Bottom half',
@@ -99,7 +99,7 @@ const TABS = [
     ['PgUp on many laptops', ['Fn', '↑']],
 ];
 
-const ORDER = ['Graphite Nova', 'Windows', 'Tabs in apps', 'Tiling', 'Switching', 'Workspaces', 'Desktop',
+const ORDER = ['Nova', 'Windows', 'Tabs in apps', 'Tiling', 'Switching', 'Workspaces', 'Desktop',
     'Screenshots', 'Apps', 'Your own', 'Accessibility'];
 
 const NAMES = {

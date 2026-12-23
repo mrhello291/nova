@@ -1,4 +1,4 @@
-// The notch (linux-themer profile "graphite-nova")
+// The notch (linux-themer profile "nova")
 //
 // The top bar as three drops of frosted glass that come when the pointer is near: the notch in
 // the middle, the workspaces on the left, the tray and system icons on the right. Menus,

@@ -1,4 +1,4 @@
-// Nova widgets (linux-themer profile "graphite-nova")
+// Nova widgets (linux-themer profile "nova")
 //
 // A clock with the date and the next event, the weather, what's playing, and three rings (CPU,
 // memory, battery), drawn in the shell's background layer: above the wallpaper, below every window.

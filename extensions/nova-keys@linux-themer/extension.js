@@ -1,4 +1,4 @@
-// Nova shortcut sheet (linux-themer profile "graphite-nova")
+// Nova shortcut sheet (linux-themer profile "nova")
 //
 // Super+/ shows the keyboard shortcuts on one card, as they're set right now. Type to
 // filter; Escape clears the filter, then closes the sheet.

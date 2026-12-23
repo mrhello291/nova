@@ -1,4 +1,4 @@
-// Quick notes: one plain text file, ~/.local/share/graphite-nova/notes.txt.
+// Quick notes: one plain text file, ~/.local/share/nova/notes.txt.
 
 import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';
@@ -8,7 +8,7 @@ import St from 'gi://St';
 
 Gio._promisify(Gio.File.prototype, 'load_contents_async');
 
-const DIR = GLib.build_filenamev([GLib.get_user_data_dir(), 'graphite-nova']);
+const DIR = GLib.build_filenamev([GLib.get_user_data_dir(), 'nova']);
 const FILE = GLib.build_filenamev([DIR, 'notes.txt']);
 const SAVE_AFTER_MS = 800;
 

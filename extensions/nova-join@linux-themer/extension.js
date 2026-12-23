@@ -1,4 +1,4 @@
-// Nova join (linux-themer profile "graphite-nova")
+// Nova join (linux-themer profile "nova")
 //
 // Makes one window of several. Super+G gathers the windows of the app you're in, on this
 // workspace, into the one in front. And a window that's dragged by its title bar to the right

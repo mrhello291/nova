@@ -1,4 +1,4 @@
-# Graphite Nova prompt: where you are, the branch, what's changed, and how long the last
+# Nova prompt: where you are, the branch, what's changed, and how long the last
 # command took. One colour per meaning: slate for places, green for clean, rose for trouble.
 "$schema" = "https://starship.rs/config-schema.json"
 add_newline = true

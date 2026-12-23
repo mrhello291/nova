@@ -18,7 +18,7 @@ Gio._promisify(Gio.File.prototype, 'replace_contents_bytes_async', 'replace_cont
 Gio._promisify(Soup.Session.prototype, 'send_and_read_async');
 
 const SERVICE = 'https://api.open-meteo.com/v1/forecast';
-const DIR = GLib.build_filenamev([GLib.get_user_data_dir(), 'graphite-nova']);
+const DIR = GLib.build_filenamev([GLib.get_user_data_dir(), 'nova']);
 const FILE = GLib.build_filenamev([DIR, 'weather.json']);
 
 const MINUTE = 60 * 1000;

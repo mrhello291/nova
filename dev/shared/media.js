@@ -8,7 +8,7 @@ import * as Mpris from 'resource:///org/gnome/shell/ui/mpris.js';
 Gio._promisify(Gio.File.prototype, 'load_contents_async');
 Gio._promisify(Gio.File.prototype, 'replace_contents_bytes_async', 'replace_contents_finish');
 
-const CACHE = GLib.build_filenamev([GLib.get_user_cache_dir(), 'graphite-nova', 'covers']);
+const CACHE = GLib.build_filenamev([GLib.get_user_cache_dir(), 'nova', 'covers']);
 const KEEP_COVERS = 24;
 
 function forgetOldCovers() {

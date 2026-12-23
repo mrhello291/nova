@@ -105,8 +105,11 @@ def pipelines() -> None:
 
 
 def main():
+    if not (GRAPHITE / "theme.toml").is_file():
+        raise SystemExit(f"Nova is made from Graphite, and there is none at {GRAPHITE}:\n"
+                         "git clone https://github.com/mrhello291/graphite " + repr(str(GRAPHITE)))
     shell = GRAPHITE / "shell" / "Graphite" / "gnome-shell"
-    dest = "shell/Graphite-Nova/gnome-shell"
+    dest = "shell/Nova/gnome-shell"
     write(f"{dest}/gnome-shell.css", shell / "gnome-shell.css",
           "Graphite's frosted cards on cooler, deeper glass; slate accent.")
     for f in shell.iterdir():

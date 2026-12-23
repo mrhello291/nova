@@ -1,4 +1,4 @@
-// Nova power screen (linux-themer profile "graphite-nova")
+// Nova power screen (linux-themer profile "nova")
 //
 // Super+E: lock, suspend, log out, restart, power off, over the blurred desktop. The last
 // three end your session, so they ask for a second press. That takes the place of GNOME's

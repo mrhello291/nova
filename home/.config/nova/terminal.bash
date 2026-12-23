@@ -1,7 +1,7 @@
-# Graphite Nova in the terminal. Nothing here runs by itself: add this line to ~/.bashrc
+# Nova in the terminal. Nothing here runs by itself: add this line to ~/.bashrc
 # or ~/.bash_aliases
 #
-#     [ -r ~/.config/graphite-nova/terminal.bash ] && . ~/.config/graphite-nova/terminal.bash
+#     [ -r ~/.config/nova/terminal.bash ] && . ~/.config/nova/terminal.bash
 #
 # Each part is used only when its program is installed:
 #     sudo apt install --no-install-recommends starship fastfetch btop bat eza
@@ -10,7 +10,7 @@
 
 [[ $- == *i* ]] || return 0
 
-_nova="${XDG_CONFIG_HOME:-$HOME/.config}/graphite-nova"
+_nova="${XDG_CONFIG_HOME:-$HOME/.config}/nova"
 
 # bat, in the terminal's own colours (Ubuntu calls the program batcat)
 export BAT_THEME=ansi BAT_STYLE=numbers,changes
@@ -37,10 +37,10 @@ fi
 # btop settings aren't touched, and what you change here stays changed.
 if command -v btop > /dev/null; then
     function btop {
-        local state="${XDG_STATE_HOME:-$HOME/.local/state}/graphite-nova"
+        local state="${XDG_STATE_HOME:-$HOME/.local/state}/nova"
         if [[ ! -e "$state/btop.conf" ]]; then
             mkdir -p "$state"
-            printf '%s\n' 'color_theme = "graphite-nova"' 'theme_background = False' \
+            printf '%s\n' 'color_theme = "nova"' 'theme_background = False' \
                 'rounded_corners = True' 'update_ms = 1500' > "$state/btop.conf"
         fi
         command btop --config "$state/btop.conf" --themes-dir "$_nova/btop" "$@"

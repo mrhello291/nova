@@ -1,4 +1,4 @@
-// Nova dialogs (linux-themer profile "graphite-nova")
+// Nova dialogs (linux-themer profile "nova")
 //
 // The shell's own dialogs (log out, a password, Run a command, ...) on a card of Nova's glass.
 // GNOME darkens the screen behind a dialog towards its edges, down to a sixth of its light.

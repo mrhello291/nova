@@ -1,4 +1,4 @@
-// Nova radial menu (linux-themer profile "graphite-nova")
+// Nova radial menu (linux-themer profile "nova")
 //
 // Super+X opens two rings around the pointer: your pinned apps outside, five actions inside.
 // Point and click, or use the arrow keys (left and right go round, up and down change ring),
@@ -256,7 +256,7 @@ export default class NovaRadial extends Extension {
         }
         Gio.DBus.session.call('org.gnome.SessionManager', '/org/gnome/SessionManager',
             'org.gnome.SessionManager', 'Inhibit',
-            new GLib.Variant('(susu)', ['graphite-nova', 0, 'Kept awake from the radial menu', INHIBIT_IDLE]),
+            new GLib.Variant('(susu)', ['nova', 0, 'Kept awake from the radial menu', INHIBIT_IDLE]),
             new GLib.VariantType('(u)'), Gio.DBusCallFlags.NONE, -1, null, (bus, res) => {
                 try {
                     [this._awake] = bus.call_finish(res).deepUnpack();

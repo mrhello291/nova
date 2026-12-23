@@ -5,7 +5,7 @@
 # CFLAGS and OUT can be set too, for a build to test with.
 set -euo pipefail
 here=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
-out=${OUT:-$here/../../apps/vertical-tabs/home/.local/lib/graphite-nova/gtk/4.0.0/immodules}
+out=${OUT:-$here/../../apps/vertical-tabs/home/.local/lib/nova/gtk/4.0.0/immodules}
 arch=$(gcc -print-multiarch) inc=${SYSROOT:-}/usr/include lib=/usr/lib/$arch
 [[ -d $inc/gtk-4.0 ]] || { echo "GTK 4's headers aren't in $inc: see the top of this script" >&2; exit 1; }
 
