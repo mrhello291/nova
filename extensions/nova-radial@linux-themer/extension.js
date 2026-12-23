@@ -23,6 +23,7 @@ const MAX_APPS = 12;
 const APP_SIZE = 68, ACTION_SIZE = 52, HUB = 104;
 const ACTION_RADIUS = 98;
 const POP_MS = 230;
+const GROW = 1.2;                       // the chosen app's icon
 const CAFFEINE = 'caffeine@patapon.info';
 const ACTIVE = 1;                       // ExtensionState.ACTIVE
 const INHIBIT_IDLE = 8;                 // GSM_INHIBITOR_FLAG_IDLE
@@ -128,6 +129,7 @@ export default class NovaRadial extends Extension {
             const y = cy + radius * Math.sin(angle) - size * s / 2;
             button.set_position(Math.round(x), Math.round(y));
             button.set_pivot_point(0.5, 0.5);
+            item.icon.set_pivot_point(0.5, 0.5);
             button.connect('notify::hover', () => button.hover && this._select(button));
             button.connect('clicked', () => this._run(button));
             canvas.add_child(button);
@@ -154,10 +156,24 @@ export default class NovaRadial extends Extension {
     }
 
     _select(button) {
+        if (button === this._selected)
+            return;
         this._selected?.remove_style_class_name('selected');
+        this._grow(this._selected, 1);
         this._selected = button;
         button.add_style_class_name('selected');
+        this._grow(button, GROW);
         this._hub.text = button._item.name;
+    }
+
+    // an app has no disc to light up, so its icon grows
+    _grow(button, scale) {
+        if (button?.has_style_class_name('app')) {
+            button.child.ease({
+                scale_x: scale, scale_y: scale,
+                duration: 130, mode: Clutter.AnimationMode.EASE_OUT_CUBIC,
+            });
+        }
     }
 
     _run(button) {

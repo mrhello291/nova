@@ -33,6 +33,14 @@
     background-color: #536577;
 }
 
+/* the app icons already share one shape: no disc behind them, the chosen one grows instead */
+.nova-radial-item.app,
+.nova-radial-item.app.selected,
+.nova-radial-item.app:active {
+    background-color: transparent;
+    border-color: transparent;
+}
+
 .nova-radial-hub-disc {
     border-radius: 999px;
 }
