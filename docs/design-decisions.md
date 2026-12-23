@@ -6,6 +6,7 @@ works the way it does is in [its own list](https://github.com/mrhello291/linux-t
 | decision | in one line |
 |---|---|
 | [A profile of its own, generated from Graphite](#a-profile-of-its-own-generated-from-graphite) | going back is one command, and Graphite's fixes reach both |
+| [Ubuntu's sage is replaced, not avoided](#ubuntus-sage-is-replaced-not-avoided) | no accent setting gives slate |
 | [Each extension carries a copy of what it shares](#each-extension-carries-a-copy-of-what-it-shares) | so every part can be switched off by itself |
 | [The power screen confirms, GNOME decides](#the-power-screen-confirms-gnome-decides) | apps with unsaved work still get their say |
 | [One glass, and one place for its numbers](#one-glass-and-one-place-for-its-numbers) | the surfaces had drifted apart |
@@ -41,6 +42,19 @@ leaves slate and light text as they are.
 
 **Why.** Going back has to be one command. Copying the stylesheets by hand would
 leave Nova behind at Graphite's next fix; this way both get it.
+
+## Ubuntu's sage is replaced, not avoided
+
+**Decision.** Selected text, the preview of a tiled window and the boxes you drag with the
+mouse are slate in the shell, in plain GTK 4 apps and in Chrome. Graphite covers each place, and Nova
+gets it from there: `accent.css` through `dev/build.py`, the GTK 4 theme as it is.
+
+**Why.** Ubuntu turns the accent setting "slate" into its own sage green, and plain GTK 4 apps
+use a theme with that sage written into it. No setting gives Nova's slate. How each place is
+covered, and why that way, is in
+[Graphite's README](https://github.com/mrhello291/graphite#no-sage-left-over).
+
+**Cost.** They're copies of Ubuntu's rules, so they're generated again after a Yaru update.
 
 ## Each extension carries a copy of what it shares
 
