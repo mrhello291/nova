@@ -38,6 +38,7 @@ Graphite, which comes with it. If themer can't find it: `themer add https://gith
 ## Why Nova
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
     Q["A quiet desktop:<br/>your wallpaper,<br/>a few widgets"]:::desk
     Q -->|"pointer to the top edge"| N["The notch<br/>clock, music, settings"]:::src
@@ -108,6 +109,7 @@ which goes by itself.
 ## What's in it
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
     G["Graphite<br/>the base: styling,<br/>icons, fonts"]:::ask --> N["Nova"]:::src
     P["Nova's own parts<br/>notch, widgets, panels,<br/>tabs, motion"]:::src --> N

@@ -9,6 +9,7 @@ How Nova's folder is made, for changing it. Why it's made this way is in [design
 ## How the parts fit together
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
     G["Graphite's<br/>styling"]:::ask --> B(["The build<br/>cools the greys,<br/>adds Nova's rules"]):::eng
     P["Nova's own<br/>rules and glass"]:::src --> B
