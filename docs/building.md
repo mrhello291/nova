@@ -4,6 +4,7 @@ How Nova's folder is made, for changing it. Why it's made this way is in [design
 
 - [How the parts fit together](#how-the-parts-fit-together)
 - [Working on it](#working-on-it)
+- [The wallpaper](#the-wallpaper)
 - [The pictures and loops](#the-pictures-and-loops)
 
 ## How the parts fit together
@@ -43,6 +44,16 @@ $ themer apply nova          # links into the folder, so most edits show live
 Run `dev/build.py` after changing Graphite's styling or a file in `dev/shared/`.
 A file in `shell/` and `gtk-*/`, and `extensions.d/blur-my-shell-pipelines.toml`, is generated,
 so an edit there is lost. How the glass looks is set at the top of `dev/shared/glass.js`.
+
+## The wallpaper
+
+[`dev/gen-wallpaper.py`](../dev/gen-wallpaper.py) paints it, and the picture is the same every time. Try a change small
+first: the full size takes about a minute.
+
+```console
+$ dev/gen-wallpaper.py /tmp/try.png 1280 720     # a preview
+$ dev/gen-wallpaper.py                           # wallpapers/Nova/blue-lake.jpg
+```
 
 ## The pictures and loops
 

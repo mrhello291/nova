@@ -33,6 +33,7 @@ works the way it does is in [its own list](https://github.com/mrhello291/linux-t
 | [Joining windows takes the desktop and the app](#joining-windows-takes-the-desktop-and-the-app) | neither knows enough alone |
 | [The glass in an app cuts the page out](#the-glass-in-an-app-cuts-the-page-out) | or sharp text shows under the blur |
 | [The terminal part is one line you add](#the-terminal-part-is-one-line-you-add) | your shell's files are yours |
+| [The wallpaper is painted by a script](#the-wallpaper-is-painted-by-a-script) | it's free to share, and leaves room for the widgets |
 
 ## A profile of its own, generated from Graphite
 
@@ -381,3 +382,15 @@ source it. `ls` with options stays the real `ls`.
 **Why.** themer doesn't edit `.bashrc`: it's yours, and a broken one locks you out of
 a terminal. eza reads some options differently (`ls -ltr` is an error there), and a
 habit that stops working isn't worth the icons.
+
+## The wallpaper is painted by a script
+
+**Decision.** Nova has a wallpaper of its own, AI-generated: Claude wrote the program that paints it,
+`dev/gen-wallpaper.py`. No photo, painting or image model goes in.
+
+**Why.** Everything in this repository has to be free to pass on. A painting found online is its artist's, and
+crediting them isn't the same as having their permission. Image services have terms of their own, and some of
+their free plans don't allow it. A script also puts things where Nova needs them: the corners are dark and calm,
+because that's where the clock, the weather, the song and the rings are.
+
+**Cost.** Changing the picture means changing a program. Graphite's plain wallpaper is still there to pick.

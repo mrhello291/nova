@@ -119,13 +119,15 @@ stage() {
   keys Escape                                 # the first key of a new shell gets lost
 }
 
-# tabs FOLDER…: more tabs in the Files window that has the focus
+# tabs FOLDER…: more tabs in the Files window that has the focus. A window can lose its first key,
+# and one that comes while a folder still opens: a tab would be missing
 tabs() {
   local folder
+  keys Escape
   for folder in "$@"; do
-    combo Control_L t; sleep 0.4
-    combo Control_L l; sleep 0.2
-    typ "$HOME/$folder"; sleep 0.2
+    combo Control_L t; sleep 0.9
+    combo Control_L l; sleep 0.4
+    typ "$HOME/$folder"; sleep 0.7
   done
 }
 
