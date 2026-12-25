@@ -25,6 +25,10 @@ Graphite, which comes with it. If themer can't find it: `themer add https://gith
 
 ## See it move
 
+
+https://github.com/user-attachments/assets/33f4f291-96bd-442e-9d68-262b3fd8ea50
+
+
 **The notch.** No top bar: three shapes of glass that come when you're close, and menus that pour out of them.
 
 ![The pointer nears the top edge and the notch comes out with the clock and the song, then the right corner opens quick settings, the left one shows the workspaces, and a notification drips from the edge](images/demo-notch.webp)
