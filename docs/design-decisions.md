@@ -32,6 +32,7 @@ works the way it does is in [its own list](https://github.com/mrhello291/linux-t
 | [A tab stays in its window until it's put down](#a-tab-stays-in-its-window-until-its-put-down) | an interrupted drag loses nothing |
 | [Joining windows takes the desktop and the app](#joining-windows-takes-the-desktop-and-the-app) | neither knows enough alone |
 | [The glass in an app cuts the page out](#the-glass-in-an-app-cuts-the-page-out) | or sharp text shows under the blur |
+| [An empty folder is glass too](#an-empty-folder-is-glass-too) | GNOME paints that page like a solid list |
 | [The terminal part is one line you add](#the-terminal-part-is-one-line-you-add) | your shell's files are yours |
 | [The wallpaper is painted by a script](#the-wallpaper-is-painted-by-a-script) | it's free to share, and leaves room for the widgets |
 
@@ -373,6 +374,15 @@ still down.
 
 **Why.** Graphite's Files window is see-through. Drawing the blur on top left the sharp file names
 showing underneath it.
+
+## An empty folder is glass too
+
+**Decision.** The page that says a folder is empty, or that a search found nothing, has no
+background of its own, so the window's glass shows. The rule is in `dev/parts/gtk-4.0-gtk.css`.
+
+**Why.** Files marks that page as a view, like a list or a text area, and Nova keeps those solid so
+they're easy to read. A folder with files in it was glass, and an empty one was a dark block. There's
+only an icon and a line of large text on it, which read well on glass.
 
 ## The terminal part is one line you add
 

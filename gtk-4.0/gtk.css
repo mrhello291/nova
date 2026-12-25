@@ -395,3 +395,10 @@ window:backdrop .sidebar-pane,
 *:focus-visible {
     outline-color: rgba(168, 184, 202, 0.65);
 }
+
+
+/* Nova: the page that says a folder is empty, or that a search found nothing, is glass like the
+   files are. It's marked as a view, and those are solid. */
+statuspage.view {
+    background: none;
+}
