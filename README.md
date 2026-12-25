@@ -1,5 +1,9 @@
 # Nova
 
+**A quiet GNOME desktop: dark glass, one slate accent, and a top bar that stays away until you reach for it.**
+
+![Nova on GNOME 50: the notch's three parts along the top, a clock, the next event and the weather on the wallpaper, what's playing, and rings for CPU, memory and battery](images/desktop.webp)
+
 [Graphite](https://github.com/mrhello291/graphite) taken further: the same slate accent on cooler, deeper
 glass, plus a notch, desktop widgets and four panels that appear when you ask
 for them. A profile for [linux-themer](https://github.com/mrhello291/linux-themer), made for Ubuntu 26.04 / GNOME 50.
@@ -8,10 +12,73 @@ for them. A profile for [linux-themer](https://github.com/mrhello291/linux-theme
 $ themer add https://github.com/mrhello291/nova
 $ themer apply nova          # then log out and back in: it brings new extensions
 $ themer apply graphite      # and back again
+$ themer remove              # or back to exactly how it was before themer
 ```
 
-Nova builds on Graphite, which comes with linux-themer. If themer can't find it:
-`themer add https://github.com/mrhello291/graphite`.
+<sub>No `themer` yet? [Install it first](https://github.com/mrhello291/linux-themer#readme): two commands. Nova builds on
+Graphite, which comes with it. If themer can't find it: `themer add https://github.com/mrhello291/graphite`.</sub>
+
+**Contents:** [See it move](#see-it-move) · [Why Nova](#why-nova) · [The look](#the-look) · [Shortcuts](#shortcuts) ·
+[What's in it](#whats-in-it) · [The notch](#the-notch) · [The weather](#the-weather) · [The tabs](#the-tabs) ·
+[What it costs](#what-it-costs) · [The terminal](#the-terminal) · [How it's built](#how-the-parts-fit-together)
+
+## See it move
+
+**The notch.** No top bar: three shapes of glass that come when you're close, and menus that pour out of them.
+
+![The pointer nears the top edge and the notch comes out with the clock and the song, then the right corner opens quick settings, the left one shows the workspaces, and a notification drips from the edge](images/demo-notch.webp)
+
+**The panels.** One shortcut each, and the same one closes it again.
+
+![The side deck, the radial menu around the pointer, the power screen asking for a second press, and the shortcut sheet being filtered](images/demo-panels.webp)
+
+**The tabs.** Hidden in the window's edge, and whole windows can become one.
+
+![Files with its tabs flowing out of the right edge, then a second window joining it as a tab](images/demo-tabs.webp)
+
+## Why Nova
+
+- **The screen is yours.** No bar, no strip. The notch comes when the pointer is close, or with `Super+T`, and the
+  widgets fade out while a window is over them.
+- **One glass everywhere.** The notch, menus, the dock, dialogs, panels and notifications share the same frosted glass,
+  and its numbers are set in one file.
+- **It's light.** Two to five MB more of GNOME Shell's memory than Graphite when it has just started, and it's all [measured](#what-it-costs).
+- **Take what you like.** Nearly every part is an extension of its own, with a switch in `themer ui`.
+- **It comes off again.** `themer remove` puts back exactly what you had.
+
+## The look
+
+| Windows | Side deck |
+|---|---|
+| ![Files with its tabs as dashes in the right edge, Text Editor and the terminal](images/windows.webp) | ![The side deck: system graphs, the apps using the most memory, timers, notes and the power mode](images/deck.webp) |
+| Files, Text Editor and the terminal in the same greys. The dashes in Files' right edge are its tabs. | `Super+C`: what the computer is doing, timers, notes and the power mode. |
+
+| Quick settings | Calendar and notifications |
+|---|---|
+| ![Quick settings growing out of the notch's right part, with slate toggles](images/quick-settings.webp) | ![The calendar growing out of the notch's middle, with notifications and an event](images/calendar.webp) |
+| They grow out of the right part of the notch. What's on is slate. | They grow out of the middle one, with the song on top. |
+
+| Radial menu | Power screen |
+|---|---|
+| ![Pinned apps in a ring, and five quick actions inside it](images/radial.webp) | ![Lock, suspend, log out, restart, and power off in red, waiting for a second press](images/power.webp) |
+| `Super+X`: your pinned apps around the pointer, quick actions inside. | `Super+E`: what would close your apps asks for a second press. |
+
+| Tabs | Notification |
+|---|---|
+| ![The list of tabs open at a window's right edge](images/tabs.webp) | ![A notification that has dripped from the top edge](images/notification.webp) |
+| The list opens where the dashes are, and goes when you leave. | It drips from the edge and settles below it. |
+
+| Shortcut sheet | Dialogs |
+|---|---|
+| ![Every keyboard shortcut on one card](images/shortcuts.webp) | ![GNOME's Run dialog on a card of the same glass, with the desktop dimmed](images/dialog.webp) |
+| `Super+/`: every shortcut as it's set on your machine. | GNOME's own dialogs, on the same glass. |
+
+![The lock screen: a large thin clock over the blurred wallpaper](images/lock-screen.webp)
+
+**Lock screen.** Graphite's large, thin clock. It fades in while the clock settles, and fades away when you unlock.
+
+<sub>All of these come from a real GNOME Shell 50 running headless in themer's sandbox, with Nova applied by `themer apply nova`
+and Graphite's wallpaper, which is the one you get. The song, the weather, the event and the notes are made up.</sub>
 
 ## Shortcuts
 
@@ -86,6 +153,9 @@ $ themer cities add Lisbon --apply
 themer keeps them apart from the profile, in your own overlay. In the top right corner you then get the
 temperature, the sky, the day's highest and lowest, and the next five hours.
 
+<details>
+<summary>Several cities, your location, no internet, Fahrenheit, and where it comes from</summary>
+
 - **Several cities:** click the widget for the next one, in the order of your list. It stays on the one you left it on.
 - **Location switched on** in GNOME's settings: it goes to the city you're in, when that's
   within 150 km. Switched off: the last city stays.
@@ -96,6 +166,8 @@ temperature, the sky, the day's highest and lowest, and the next five hours.
 The forecast comes from [Open-Meteo](https://open-meteo.com), free and without an account. It's
 asked every half hour, for all your cities at once, and gets their positions, never yours. The last
 answer is kept in `~/.local/share/nova/weather.json`.
+
+</details>
 
 ## The tabs
 
@@ -116,6 +188,9 @@ in the middle of the window's right edge, the brightest for the tab you're on.
 | press `Alt+1` to `Alt+9` | go straight to that tab |
 | press `Ctrl+Shift+PgDn` or `Ctrl+Shift+PgUp` | move the tab down or up the list |
 
+<details>
+<summary>Laptops without PgUp and PgDn, which apps it works in, and what can't be joined</summary>
+
 **No PgUp and PgDn keys?** On many laptops they're `Fn+↑` and `Fn+↓`, so the next tab is
 `Ctrl+Fn+↓`. Files and Text Editor also take `Ctrl+Tab` and `Ctrl+Shift+Tab`. These are the apps' own
 shortcuts, and they're on the `Super+/` sheet too.
@@ -132,6 +207,8 @@ Unlike the rest of Nova this is compiled code, for 64-bit Intel and AMD processo
 is [`dev/tabs/nova-tabs.c`](dev/tabs/nova-tabs.c). On anything else, build it with
 `dev/tabs/build.sh` or switch Vertical tabs off.
 
+</details>
+
 ## What it costs
 
 Measured in themer's sandbox (GNOME Shell 50.1, 1920x1200), next to Graphite:
@@ -143,6 +220,9 @@ Measured in themer's sandbox (GNOME Shell 50.1, 1920x1200), next to Graphite:
 | graphics memory | 137 MB | 127 MB |
 | CPU, desktop at rest | 0.4% | 0.6% |
 | CPU, music playing | 0.2% | 2.1% |
+
+<details>
+<summary>What the notch, the tabs, the weather and the deck add</summary>
 
 The notch's ink adds nothing measurable at rest or with music. While it moves, for about a
 second each time, it works harder than GNOME's own fade: opening one menu after another
@@ -156,6 +236,8 @@ three cities.
 
 The deck reads the system only while it's open. The rings read it every four
 seconds, and not while a window is over them.
+
+</details>
 
 ## The terminal
 
@@ -201,3 +283,15 @@ Run `dev/build.py` after changing Graphite's styling or a file in `dev/shared/`.
 A file in `shell/` and `gtk-*/`, and `extensions.d/blur-my-shell-pipelines.toml`, is generated,
 so an edit there is lost. How the glass looks is set at the top of `dev/shared/glass.js`. Why it works this way is in
 [design decisions](docs/design-decisions.md).
+
+**The pictures and loops** are made by a script, so they can all be made again after a change. The scenes are in
+[`dev/showcase/`](dev/showcase/scenes.sh), and linux-themer's
+[showcase](https://github.com/mrhello291/linux-themer/blob/main/docs/testing.md#screenshots-and-the-demo-video) plays them:
+
+```console
+$ cd linux-themer && tests/sandbox/showcase/showcase.sh all --profile nova --docs
+```
+
+## License
+
+GPL-3.0-or-later.
